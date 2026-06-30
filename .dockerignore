@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.venv
+.git
+tests
+*.md
+agent.md
+outputs
+uploads
+tmp
